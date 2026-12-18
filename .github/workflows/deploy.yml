@@ -25,3 +25,4 @@ jobs:
           path: .
       - uses: actions/deploy-pages@v4
         id: deployment
+# trigger: pages enabled 2026-12-18
